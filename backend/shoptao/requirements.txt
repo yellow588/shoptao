@@ -1,0 +1,41 @@
+ngo 核心
+Django>=4.2,<5.0
+
+# 认证和令牌
+PyJWT>=2.8.0
+
+# 缓存和会话
+redis>=4.5.0
+django-redis>=5.2.0
+
+# 异步任务
+celery>=5.3.0
+
+# 图片处理
+Pillow>=10.0.0
+
+# 支付宝支付
+python-alipay-sdk>=3.0.0
+
+# 跨域支持
+django-cors-headers>=4.0.0
+
+# 数据库驱动（根据您的数据库选择）
+# MySQL
+mysqlclient>=2.1.0
+# 或者 PostgreSQL
+# psycopg2-binary>=2.9.0
+
+# 生产环境 WSGI 服务器
+gunicorn>=21.0.0
+# 或者 Waitress（Windows兼容）
+# waitress>=2.1.0
+
+# 静态文件服务（生产环境）
+whitenoise>=6.0.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
+
+# 安全依赖
+cryptography>=3.4.0
